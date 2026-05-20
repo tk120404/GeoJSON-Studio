@@ -1,0 +1,6 @@
+{
+  "name": "GeoJSON Editor & Converter",
+  "description": "An interactive map and editor to draw, view, edit, import, export, and transform GeoJSON spatial data with CRS support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
